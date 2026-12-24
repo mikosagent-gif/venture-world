@@ -1,0 +1,380 @@
+{
+ "title": "Venture World Dark Modern Estate - 3D environment pack",
+ "models": {
+  "building-fund-hq.glb": {
+   "bytes": 1008780,
+   "triangles": 14713,
+   "bbox": {
+    "min": [
+     -0.47485,
+     -0.27586,
+     -0.46753
+    ],
+    "max": [
+     0.47436,
+     0.24146,
+     0.46704
+    ],
+    "minY": -0.27586,
+    "maxY": 0.24146
+   },
+   "size": [
+    0.94922,
+    0.51731,
+    0.93457
+   ],
+   "textures": [
+    {
+     "mime": "image/jpeg"
+    },
+    {
+     "mime": "image/jpeg"
+    },
+    {
+     "mime": "image/jpeg"
+    }
+   ],
+   "pbr": {
+    "baseColor": true,
+    "metallicRoughness": true,
+    "normal": true
+   }
+  },
+  "building-trophy-garage.glb": {
+   "bytes": 914616,
+   "triangles": 16493,
+   "bbox": {
+    "min": [
+     -0.47192,
+     -0.25269,
+     -0.47485
+    ],
+    "max": [
+     0.47095,
+     0.25171,
+     0.47339
+    ],
+    "minY": -0.25269,
+    "maxY": 0.25171
+   },
+   "size": [
+    0.94287,
+    0.5044,
+    0.94824
+   ],
+   "textures": [
+    {
+     "mime": "image/jpeg"
+    },
+    {
+     "mime": "image/jpeg"
+    },
+    {
+     "mime": "image/jpeg"
+    }
+   ],
+   "pbr": {
+    "baseColor": true,
+    "metallicRoughness": true,
+    "normal": true
+   }
+  },
+  "building-project-hq.glb": {
+   "bytes": 807944,
+   "triangles": 10259,
+   "bbox": {
+    "min": [
+     -0.47388,
+     -0.25952,
+     -0.44263
+    ],
+    "max": [
+     0.47436,
+     0.25952,
+     0.44751
+    ],
+    "minY": -0.25952,
+    "maxY": 0.25952
+   },
+   "size": [
+    0.94824,
+    0.51904,
+    0.89014
+   ],
+   "textures": [
+    {
+     "mime": "image/jpeg"
+    },
+    {
+     "mime": "image/jpeg"
+    },
+    {
+     "mime": "image/jpeg"
+    }
+   ],
+   "pbr": {
+    "baseColor": true,
+    "metallicRoughness": true,
+    "normal": true
+   }
+  },
+  "prop-pine-tree.glb": {
+   "bytes": 559432,
+   "triangles": 5442,
+   "bbox": {
+    "min": [
+     -0.32642,
+     -0.47583,
+     -0.30249
+    ],
+    "max": [
+     0.31958,
+     0.45044,
+     0.32935
+    ],
+    "minY": -0.47583,
+    "maxY": 0.45044
+   },
+   "size": [
+    0.646,
+    0.92627,
+    0.63184
+   ],
+   "textures": [
+    {
+     "mime": "image/jpeg"
+    },
+    {
+     "mime": "image/jpeg"
+    },
+    {
+     "mime": "image/jpeg"
+    }
+   ],
+   "pbr": {
+    "baseColor": true,
+    "metallicRoughness": true,
+    "normal": true
+   }
+  },
+  "prop-stone-lantern.glb": {
+   "bytes": 436376,
+   "triangles": 4776,
+   "bbox": {
+    "min": [
+     -0.10132,
+     -0.47583,
+     -0.10425
+    ],
+    "max": [
+     0.10132,
+     0.47534,
+     0.10425
+    ],
+    "minY": -0.47583,
+    "maxY": 0.47534
+   },
+   "size": [
+    0.20264,
+    0.95117,
+    0.2085
+   ],
+   "textures": [
+    {
+     "mime": "image/jpeg"
+    },
+    {
+     "mime": "image/jpeg"
+    },
+    {
+     "mime": "image/jpeg"
+    }
+   ],
+   "pbr": {
+    "baseColor": true,
+    "metallicRoughness": true,
+    "normal": true
+   }
+  },
+  "weapon-commander-greatsword.glb": {
+   "bytes": 637044,
+   "triangles": 7265,
+   "bbox": {
+    "min": [
+     -0.10327,
+     -0.47534,
+     -0.01831
+    ],
+    "max": [
+     0.10229,
+     0.47534,
+     0.0188
+    ],
+    "minY": -0.47534,
+    "maxY": 0.47534
+   },
+   "size": [
+    0.20557,
+    0.95068,
+    0.03711
+   ],
+   "textures": [
+    {
+     "mime": "image/jpeg"
+    },
+    {
+     "mime": "image/jpeg"
+    },
+    {
+     "mime": "image/jpeg"
+    }
+   ],
+   "pbr": {
+    "baseColor": true,
+    "metallicRoughness": true,
+    "normal": true
+   },
+   "orientation": "Upright: pommel at bottom (minY), blade tip at top (maxY). Meshy delivered it upside down; rotated 180 degrees about X (baked into vertex positions, normals kept consistent).",
+   "grip": {
+    "pommelY": [
+     -0.47534,
+     -0.386
+    ],
+    "gripY": [
+     -0.386,
+     -0.089
+    ],
+    "gripCenterY": -0.238,
+    "crossguardY": [
+     -0.089,
+     0.045
+    ],
+    "bladeY": [
+     0.045,
+     0.47534
+    ],
+    "note": "Y ranges measured from the mesh width profile. To pivot at the grip, offset the model by -gripCenterY (-(-0.238)) along Y, or attach at gripCenterY."
+   }
+  }
+ },
+ "textures": {
+  "courtyard-stone-tile.jpg": {
+   "bytes": 415439,
+   "note": "Seamless dark-slate courtyard paver texture, 1024x1024"
+  }
+ },
+ "animations": {
+  "anims/enemy-boss-anims.glb": {
+   "bytes": 116684,
+   "clips": [
+    "Walk",
+    "Run"
+   ],
+   "bones": 26,
+   "forModel": "enemy-boss.glb"
+  },
+  "anims/enemy-minion-anims.glb": {
+   "bytes": 116764,
+   "clips": [
+    "Walk",
+    "Run"
+   ],
+   "bones": 26,
+   "forModel": "enemy-minion.glb"
+  },
+  "anims/enemy-wraith-anims.glb": {
+   "bytes": 116880,
+   "clips": [
+    "Walk",
+    "Run"
+   ],
+   "bones": 26,
+   "forModel": "enemy-wraith.glb"
+  },
+  "anims/hero-brandy-anims.glb": {
+   "bytes": 116888,
+   "clips": [
+    "Walk",
+    "Run"
+   ],
+   "bones": 26,
+   "forModel": "hero-brandy.glb"
+  },
+  "anims/hero-commander-anims.glb": {
+   "bytes": 116896,
+   "clips": [
+    "Walk",
+    "Run"
+   ],
+   "bones": 26,
+   "forModel": "hero-commander.glb"
+  },
+  "anims/hero-data-sniper-anims.glb": {
+   "bytes": 116908,
+   "clips": [
+    "Walk",
+    "Run"
+   ],
+   "bones": 26,
+   "forModel": "hero-data-sniper.glb"
+  },
+  "anims/hero-finnie-anims.glb": {
+   "bytes": 116888,
+   "clips": [
+    "Walk",
+    "Run"
+   ],
+   "bones": 26,
+   "forModel": "hero-finnie.glb"
+  },
+  "anims/hero-mary-anims.glb": {
+   "bytes": 83148,
+   "clips": [
+    "Walk",
+    "Run"
+   ],
+   "bones": 24,
+   "forModel": "hero-mary.glb"
+  },
+  "anims/hero-mettie-anims.glb": {
+   "bytes": 116824,
+   "clips": [
+    "Walk",
+    "Run"
+   ],
+   "bones": 26,
+   "forModel": "hero-mettie.glb"
+  },
+  "anims/hero-mikos-anims.glb": {
+   "bytes": 116528,
+   "clips": [
+    "Walk",
+    "Run"
+   ],
+   "bones": 26,
+   "forModel": "hero-mikos.glb"
+  },
+  "anims/hero-noggie-anims.glb": {
+   "bytes": 116932,
+   "clips": [
+    "Walk",
+    "Run"
+   ],
+   "bones": 26,
+   "forModel": "hero-noggie.glb"
+  },
+  "anims/hero-rory-anims.glb": {
+   "bytes": 116956,
+   "clips": [
+    "Walk",
+    "Run"
+   ],
+   "bones": 26,
+   "forModel": "hero-rory.glb"
+  }
+ },
+ "animationUsage": {
+  "whyPerCharacter": "11 of 12 Meshy rigs share the same 24 bone names, but each rig has its own rest pose (bone offsets and rotations differ per character). Mary has a different 22-bone skeleton. Meshy clips store absolute local bone transforms, so one shared Walk/Run file would distort every character except the one it came from. Each character therefore gets its own tiny clip file (~83-117 KB, no mesh, no textures).",
+  "threejs": "const base = await loader.loadAsync('/models/hero-commander.glb'); const clips = await loader.loadAsync('/models/anims/hero-commander-anims.glb'); const mixer = new THREE.AnimationMixer(base.scene); const walk = mixer.clipAction(THREE.AnimationClip.findByName(clips.animations, 'Walk')); const run = mixer.clipAction(THREE.AnimationClip.findByName(clips.animations, 'Run')); // Idle/Attack stay inside the base model. Tracks bind by bone name."
+ }
+}
